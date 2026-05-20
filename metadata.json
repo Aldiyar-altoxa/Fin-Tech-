@@ -1,0 +1,6 @@
+{
+  "name": "LiquidityMind AI",
+  "description": "An AI-powered predictive liquidity management platform for fintech companies and neobanks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
